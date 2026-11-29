@@ -4,7 +4,7 @@ Python Flask service for **data-science / NLP expense extraction**. Clients send
 
 Part of the Finance Tracker microservices app (Kong + Kafka).
 
-**System map:** see [ARCHITECTURE.md in Auth](https://github.com/sukeerthreddy12/FinanceTrackerApplication/blob/main/ARCHITECTURE.md)
+**System map:** see [ARCHITECTURE.md in Auth](https://github.com/sukeerthreddy12/AuthService/blob/main/ARCHITECTURE.md)
 
 ## What this service does
 
@@ -54,5 +54,5 @@ Copy `.env.example` → `src/app/.env`. Never commit `.env`.
 
 ## Related repos
 
-- [Expense Service](https://github.com/sukeerthreddy12/FinanceTrackerExpenseService) (consumes this service’s events)
-- [Auth](https://github.com/sukeerthreddy12/FinanceTrackerApplication) · [User](https://github.com/sukeerthreddy12/FinanceTrackerUserService) · [Frontend](https://github.com/sukeerthreddy12/FinanceTrackerFrontend)
+- [Expense Service](https://github.com/sukeerthreddy12/ExpenseService) (consumes this service’s events)
+- [Auth](https://github.com/sukeerthreddy12/AuthService) · [User](https://github.com/sukeerthreddy12/UserService) · [Frontend](https://github.com/sukeerthreddy12/Finance-Tracker-application-FE)
